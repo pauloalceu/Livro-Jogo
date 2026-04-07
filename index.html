@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Livro-Jogo Medieval</title>
+<link rel="manifest" href="manifest.json">
+<style>
+body {
+  font-family: "Georgia", serif;
+  background: #111;
+  color: #f5e6c8;
+  padding: 20px;
+}
+#game {
+  max-width: 700px;
+  margin: auto;
+  background: rgba(20, 15, 10, 0.9);
+  padding: 20px;
+  border: 2px solid #8b6f3d;
+}
+button {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+}
+</style>
+</head>
+<body>
+
+<div id="game">
+  <h2>📖 Livro-Jogo</h2>
+  <div id="status"></div>
+  <img id="sceneImage" style="width:100%; margin-bottom:10px;">
+  <p id="text"></p>
+  <div id="choices"></div>
+  <h3>🎒 Inventário</h3>
+  <ul id="inventory"></ul>
+</div>
+
+<audio id="bgm" loop>
+  <source src="audio.mp3" type="audio/mp3">
+</audio>
+
+<script src="game.js"></script>
+<img src="fluxo.png"></img>
+</body>
+</html>
